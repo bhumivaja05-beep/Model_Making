@@ -1,0 +1,11 @@
+path: D:/KPGU/MASTERS/SEM 4/Model making/Dataset
+
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+
+names:
+  0: AloeVera
+  1: Neem
+  2: Tulsi
